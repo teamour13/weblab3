@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя страница — лабораторная работа по JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="site-title" href="#">Моя страница</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Меню</button>
+        <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+            <a href="#about">Обо мне</a>
+            <a href="#movies">Фильмы</a>
+            <a href="#music">Музыка</a>
+            <a href="#contact">Связаться</a>
+        </nav>
+    </header>
+
+    <main class="content">
+        <section class="content-left">
+            <h1>This is my first HTML page</h1>
+            <h2 id="about">About me</h2>
+            <p>
+                I live in <b>Samara city</b>, now I study at <i>SSEU</i>.
+                I love <del>sleeping</del> watching movies and reading books.
+            </p>
+
+            <button class="action-button" id="about-button" type="button">Показать дополнительную информацию</button>
+            <p class="extra-info" id="extra-info" hidden>Это моя учебная страница. Здесь я изучаю HTML, CSS и JavaScript.</p>
+
+            <h2 id="movies">My favourite movies</h2>
+            <ul>
+                <li>My private Idaho</li>
+                <li>Parasites</li>
+                <li>Drugstore cowboy</li>
+                <li>Star Wars 3</li>
+                <li>Doom generation</li>
+                <li>Cargo 200</li>
+                <li>Kill Bill</li>
+                <li>Mommy</li>
+            </ul>
+
+            <h2 id="music">My favourite music</h2>
+            <ol>
+                <li>Drain Gang</li>
+                <li>Snow Strippers</li>
+                <li>Crystal Castles</li>
+                <li>Bassvictim</li>
+                <li>The Hellp</li>
+                <li>The Libertines</li>
+                <li>Linkin Park</li>
+                <li>Radiohead</li>
+            </ol>
+
+            <section class="contact-section" id="contact">
+                <h2>How you can get with me</h2>
+                <a href="https://t.me/f0rever1nn0c3nt">Timur</a>
+
+                <h2>Форма обратной связи</h2>
+                <form id="contact-form" novalidate>
+                    <div class="form-field">
+                        <label for="name">Имя</label>
+                        <input id="name" name="name" type="text" autocomplete="name">
+                        <small class="error" id="name-error"></small>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="email">E-mail</label>
+                        <input id="email" name="email" type="text" autocomplete="email">
+                        <small class="error" id="email-error"></small>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="phone">Телефон</label>
+                        <input id="phone" name="phone" type="text" autocomplete="tel" placeholder="89001234567">
+                        <small class="error" id="phone-error"></small>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" maxlength="500" rows="5"></textarea>
+                        <div class="message-meta">
+                            <small class="error" id="message-error"></small>
+                            <small id="message-counter">0 / 500</small>
+                        </div>
+                    </div>
+
+                    <div class="form-field consent-field">
+                        <label><input id="consent" name="consent" type="checkbox"> Согласен на обработку персональных данных</label>
+                        <small class="error" id="consent-error"></small>
+                    </div>
+
+                    <button class="action-button" type="submit">Отправить</button>
+                    <p class="success-message" id="form-success" role="status" aria-live="polite"></p>
+                </form>
+            </section>
+        </section>
+
+        <aside class="content-right">
+            <img
+                class="photo"
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Manoel.jpg/250px-Manoel.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+                alt="Кот"
+            >
+        </aside>
+    </main>
+</body>
+</html>
